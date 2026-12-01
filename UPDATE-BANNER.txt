@@ -1,0 +1,1 @@
+To update the homepage banner, open featured-launch.js in a text editor, change the three quoted values, save and upload the updated file to the same GitHub repository folder as index.html. Keep all files together. The Register interest button opens contact.html with the project name prefilled. The contact form prepares an enquiry but does not send it automatically.
