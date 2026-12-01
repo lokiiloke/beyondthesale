@@ -1,0 +1,1 @@
+Edit listings.js and add verified active sale listings to the array. Each object may contain title, price, details, image (your own authorised photo URL or relative path), url (PropertyGuru listing URL). Remove sold or expired listings. No automatic PropertyGuru feed is configured. Valuations use the existing general enquiry Formspree endpoint.

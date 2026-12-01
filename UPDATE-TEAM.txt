@@ -1,0 +1,1 @@
+Edit about.html to replace each team-portrait placeholder with an img tag pointing to your own photo, e.g. <img src="images/jon.jpg" alt="Jon Loke">. Update biographies with verified details.
