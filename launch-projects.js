@@ -3,5 +3,5 @@
 window.launchProjects = [
  {name:'Amberwoods at Holland',region:'CCR',location:'Holland Link',district:'D10',tenure:'99-year leasehold',type:'Condo',status:'Enquire for updates',preview:'Contact us',description:'Explore a home in the Holland neighbourhood.',image:''},
  {name:'Thomson Reserve',region:'RCR',location:'Bright Hill Drive',district:'D20',tenure:'99-year leasehold',type:'Condo',status:'Enquire for updates',preview:'Contact us',description:'Discover residential options in Upper Thomson.',image:''},
- {name:'Wynwood Grand EC',region:'OCR',location:'Woodlands Drive 17',district:'D25',tenure:'99-year leasehold',type:'EC',status:'Enquire for updates',preview:'Contact us',description:'Explore executive condominium living in Woodlands.',image:''}
+ {name:'Wynwood Grand EC',region:'OCR',location:'Woodlands Drive 17',district:'D25',tenure:'99-year leasehold',type:'EC',status:'Enquire for updates',preview:'Contact us',description:'Explore executive condominium living in Woodlands.',image:'wyn.jpg'}
 ];
