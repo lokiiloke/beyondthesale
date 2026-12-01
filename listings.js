@@ -4,7 +4,7 @@ window.BTS_LISTINGS = [
     title: "Norwood Grand",
     price: "$1,550,000",
     details: "2 Bedrooms | 2 Bathrooms | Brand New TOP",
-    image: "images/norwood-grand.jpg",
+    image: "images/nwg.jpg",
     url: "https://www.propertyguru.com.sg/listing/for-sale-norwood-grand-500295223"
   },
   {
